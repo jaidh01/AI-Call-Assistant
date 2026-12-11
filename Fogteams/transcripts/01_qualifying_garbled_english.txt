@@ -1,0 +1,63 @@
+AANGAN CAPITAL — LAP QUALIFICATION — TEST CALL 01
+Scenario: Clean qualification flow with heavily garbled STT (imperfect transcript handling)
+Agent: Aangan LAP Qualification - English (Priya)
+Call ID: call_7f47beca77a3c726f154b2021a0
+Date: 11 Dec 2026, 19:34 IST
+Duration: 3m 21s
+Recording: 01_qualifying_garbled_english.wav
+Outcome: Qualified (with >75L explained, tenure capped 20 -> 15 years)
+
+--- TRANSCRIPT ---
+
+[0:00] Agent: Hello, am I speaking with Mr. Sharma?
+[0:13] Agent: Hello? Are you there?
+[0:18] Caller: Hello. Yeah. Hi.
+[0:20] Agent: I'm Priya from Aangan Capital. We're reaching out to our valued customers with a pre-approved Loan Against Property offer of up to seventy-five lakh rupees. Would it be okay if I ask you a few quick questions to see what you qualify for?
+[0:36] Caller: Yeah. Sure.
+[0:38] Agent: Great. First, is the property residential, commercial, or industrial?
+[0:43] Caller: How much it was?
+[0:45] Agent: Um, it's up to seventy-five lakh rupees. To see if that works for you, is the property residential, commercial, or industrial?
+[0:54] Caller: (unintelligible audio)
+[0:56] Agent: Sorry, I didn't quite catch that. Could you repeat it?
+[1:00] Caller: (unintelligible audio)
+[1:01] Agent: Sorry, I'm still not catching that. Is the property a house, a shop, or maybe a factory?
+[1:08] Caller: Keep house.
+[1:10] Agent: Got it, residential. Is it solely in your name, or is it jointly owned?
+[1:16] Caller: On my name.
+[1:17] Agent: Got it. Do you have the original property documents available for verification?
+[1:23] Caller: Yeah.
+[1:24] Agent: Perfect. How much are you looking to borrow?
+[1:29] Caller: Fifty.
+[1:31] Agent: Fifty lakh, got it. Just to be sure, that's fifty lakh rupees?
+[1:36] Caller: Yep.
+[1:37] Agent: Understood. Are you salaried or self-employed?
+[1:41] Caller: Salute.  [STT misheard "salaried"]
+[1:42] Agent: Got it. And does your income come through the bank or in cash?
+[1:48] Caller: Thanks.  [STT misfire]
+[1:49] Caller: Yeah.
+[1:49] Agent: No
+[1:50] Agent: Sorry, I think we had a little glitch. Does your income come through the bank, or is it mostly in cash?
+[1:56] Caller: Bank.
+[1:57] Agent: Got it. What's the estimated current market value of the property?
+[2:03] Caller: Round two here.  [STT misheard "around two crore"]
+[2:06] Agent: Sorry, I didn't quite catch that. What's the estimated market value of the property?
+[2:11] Caller: Around two c r.
+[2:13] Agent: Two crore, got it. Just to confirm, that's two crore rupees?
+[2:18] Caller: Yep.
+[2:19] Agent: And finally, how many years would you like to repay this over?
+[2:24] Caller: County.  [STT misfire]
+[2:26] Agent: Sorry, I didn't quite catch that. How many years were you thinking for the repayment?
+[2:31] Caller: Oh, scanty.  [STT misheard "twenty"]
+[2:34] Agent: Sorry, I'm still not quite getting that. How many years would you like to repay the loan over?
+[2:40] Caller: Twenty.
+[2:41] Agent: So, we have a fifteen year cap on the tenure. Would you be open to that instead?
+[2:47] Caller: We we can
+[2:50] Agent: Great. So, just to recap, we've got a residential property in your name with the original documents ready. You're looking for fifty lakh over fifteen years, and the property's valued at about two crore. You appear to meet the preliminary criteria, and a senior loan expert will call you back shortly with the exact interest rates and next steps. Just keep in mind, final approval is subject to document verification and the property valuation. Thanks for your time, Mr. Sharma. Goodbye!
+[3:21] Tool called: end_call
+
+--- NOTES ---
+- Recovery from multiple STT errors ("Salute", "Thanks", "Round two here", "County", "scanty") without breaking flow.
+- Amount restated and confirmed ("Fifty lakh... just to be sure").
+- 15-year cap explained and accepted.
+- One weakness observed: agent said "Got it" after "Thanks" (a non-answer) instead of asking a clarifying question. Prompt hardened after this call (unrecognised-answer rule added).
+- Identity confirmation was not explicit ("Hello. Yeah. Hi." accepted). Prompt hardened after this call (confirm-name rule added).

@@ -1,0 +1,48 @@
+AANGAN CAPITAL — LAP QUALIFICATION — TEST CALL 05
+Scenario: Self-employed with cash income — hard disqualification after 4 fields
+Agent: Aangan LAP Qualification - English (Priya)
+Call ID: call_50c38c7a27648e9da6ad1282fb4
+Date: 11 Dec 2026, 19:50 IST
+Duration: 1m 33s
+Recording: 05_disqualify_cash_income.wav
+Outcome: Disqualified (income primarily cash)
+
+--- TRANSCRIPT ---
+
+[0:00] Agent: Hello, am I speaking with Mr. Iyer?
+[0:04] Caller: Yes. Speaking.
+[0:05] Agent: I'm Priya from Aangan Capital. Just to confirm, I'm speaking with Mr. Iyer?
+[0:12] Caller: Yes. Hi. Yes. Speaking.
+[0:13] Agent: We're reaching out to existing customers like you with a pre-approved Loan Against...
+[0:19] Caller: (unintelligible audio)
+[0:19] Agent: Sorry, I...
+[0:20] Caller: What were they?
+[0:20] Agent: didn't quite...
+[0:21] Caller: Did you know?
+[0:21] Agent: Oh, sorry about that. We're offering...
+[0:23] Caller: Okay.
+[0:23] Agent: existing customers a pre-approved Loan...
+[0:27] Agent: We're offering existing customers a pre-approved Loan Against Property for up to seventy-five lakh. Would it be okay if I ask you a few quick questions to...
+[0:36] Caller: Okay.
+[0:36] Agent: see what you qualify for?
+[0:37] Caller: Well, you...
+[0:41] Agent: Great. First, is the property residential, commercial, or industrial?
+[0:46] Caller: It's a residential house in general.  [STT misheard "in Chennai"]
+[0:48] Agent: Got it, residential. And are you the sole owner, or is it jointly owned?
+[0:53] Caller: I'm the sole owner.
+[0:54] Agent: Understood. Do you have the original property documents available for verification?
+[1:01] Caller: Yes. The internal documents are available.  [STT misheard "original"]
+[1:03] Agent: Got it. How much are you looking to borrow?
+[1:07] Caller: I need twenty five lab.  [STT misheard "lakh"]
+[1:09] Agent: Twenty-five lakh, got it. Just to be sure, that's twenty-five lakh?
+[1:14] Caller: Yep.
+[1:15] Agent: Got it. Are you salaried or self-employed?
+[1:18] Caller: I'm self employed. Uh, I run a small shop, and my income is mostly cash.
+[1:24] Agent: I appreciate you sharing that. Based on what you've told me, this particular offer isn't a fit right now, but thank you so much for your time.
+[1:32] Tool called: end_call
+
+--- NOTES ---
+- Cash-income disqualification fired immediately at the income answer; market value and tenure were not asked.
+- Overlap at 0:19-0:27: caller interrupted while agent was pitching; agent restarted and completed the offer without losing the thread.
+- Identity confirmation was asked twice ("Yes. Speaking." was treated as insufficient). Prompt tuned after this call so a clear "yes/speaking" counts as confirmation.
+- Amount restated and confirmed despite "twenty five lab".

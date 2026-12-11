@@ -1,0 +1,31 @@
+AANGAN CAPITAL — LAP QUALIFICATION — TEST CALL 04
+Scenario: Commercial property, jointly owned, but no original documents — hard disqualification
+Agent: Aangan LAP Qualification - English (Priya)
+Call ID: call_d8f8556740d7ecce177fd214974
+Date: 11 Dec 2026, 19:48 IST
+Duration: 1m 03s
+Recording: 04_disqualify_no_originals.wav
+Outcome: Disqualified (original documents not available)
+
+--- TRANSCRIPT ---
+
+[0:00] Agent: Hello, am I speaking with Mr. Khan?
+[0:02] Caller: You said office one.  [STT misfire]
+[0:06] Agent: Sorry, I didn't quite catch that. Just to confirm, I'm speaking with Mr. Khan?
+[0:11] Caller: Yes. Colin speaking.  [STT misheard "Khan"]
+[0:13] Agent: Got it. I'm calling from Aangan Capital. We're reaching out to our valued customers with a pre-approved Loan Against Property offer for up to seventy-five lakh rupees. Would it be okay if I ask you a few quick questions to see what you qualify for?
+[0:28] Caller: Go ahead.
+[0:29] Agent: Great. First, is the property residential, commercial, or industrial?
+[0:34] Caller: It's a commercial shop in there.  [STT misheard "in Delhi"]
+[0:36] Agent: Got it, a commercial shop. And is that solely in your name, or is it jointly owned?
+[0:42] Caller: It's John Lee on with my brother.  [STT misheard "jointly owned"]
+[0:45] Agent: Understood. Do you have the original property documents available for verification?
+[0:51] Caller: No. I only have photocopies. The business are with the bank.  [STT misheard "originals"]
+[0:55] Agent: I appreciate you sharing that. Based on that, this particular offer isn't a fit right now, but thank you so much for your time.
+[1:02] Tool called: end_call
+
+--- NOTES ---
+- New identity-confirmation rule fired correctly at 0:06 after a garbled reply.
+- Commercial property accepted; joint ownership accepted and recorded without pitching the co-owner.
+- Photocopies treated as "not originals" and disqualified immediately, before the loan-amount question.
+- No checklist questions continued after the disqualifying answer.

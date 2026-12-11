@@ -1,0 +1,48 @@
+AANGAN CAPITAL — LAP QUALIFICATION — TEST CALL 07 (HINDI)
+Scenario: Full Hindi qualification; ₹1 crore request capped to ₹75 lakh and accepted
+Agent: Aangan LAP Qualification - Hindi (Priya)
+Call ID: call_93a825a1d63c257e614f8a5a854
+Date: 11 Dec 2026, 19:56 IST
+Duration: 2m 44s
+Recording: 07_qualifying_hindi.wav
+Outcome: Qualified (Hindi); call ended by user because agent did not hang up after goodbye
+
+--- TRANSCRIPT (as transcribed by Retell) ---
+
+[0:00] Agent: Namaste, kya main Mr. Singh se baat kar rahi hoon? Main Priya baat kar rahi hoon Aangan Capital se.
+[0:09] Caller: मैं सिंह बोल रहा हूँ।
+[0:11] Agent: Namaste Mr. Singh, aapse baat karke khushi hui. Aangan Capital apne purane grahako ke liye ek pre-approved Loan Against Property offer laya hai, jisme aap 75 lakh rupaye tak ka loan le sakte hain. Kya main aapse kuch sawal pooch sakti hoon taaki hum check kar sakein ki aap iske liye eligible hain?
+[0:31] Caller: हाँ, बोलिए।
+[0:32] Agent: Dhanyawad. Sabse pehle, kya aap mujhe bata sakte hain ki aapki property kis tarah ki hai—residential hai, commercial hai, ya industrial?
+[0:41] Caller: ये दिल्ली में एक रेसिडेंशियल फ्लैट है।
+[0:43] Agent: Theek hai, residential flat hai, samajh gayi. Kya aap is property ke akele maalik hain, ya ye joint ownership mein hai?
+[0:51] Caller: मैं अकेला ओनर हूँ।
+[0:53] Agent: Got it. Kya aapke paas property ke original documents verification ke liye available hain?
+[1:00] Caller: हाँ, ओरिजिनल डॉक्यूमेंट्स मेरे पास हैं।
+[1:02] Agent: Ji, bahut badhiya. Aap kitna loan lena chahte hain?
+[1:07] Caller: मुझे 1 करोड़ चाहिए।
+[1:09] Agent: Dekhiye, is offer ki maximum limit 75 lakh rupaye hai. Kya aap 75 lakh ki maximum amount ke saath aage badhna chahenge?
+[1:17] Caller: ठीक है, 75 लाख चलेगा।
+[1:19] Agent: Theek hai, Toh, kya aap salaried hain ya self-employed? Aur kya aapki...
+[1:25] Caller: मैं...
+[1:27] Agent: Ji, bataiye?
+[1:29] Caller: मैं सेल्फ एंप्लॉयड हूँ। मेरी इनकम बैंक में आती है।
+[1:32] Agent: Theek hai, samajh gayi. Aapki property ki current market value lagbhag kitni hai?
+[1:39] Caller: मार्केट वैल्यू लगभग 2 करोड़ है।
+[1:41] Agent: Theek hai, Aap is loan ko kitne saalon mein chukana chahenge?
+[1:46] Caller: 10 साल में रिपे करने का।
+[1:48] Agent: Theek hai, 10 saal. Toh Mr. Singh, aapka residential flat hai, aap 75 lakh ka loan 10 saal ke liye lena chahte hain, aur aapke paas original documents bhi hain. Aap preliminary criteria meet karte hain, isliye hamare senior loan expert aapse jald hi baat karenge aur aapko exact interest rates aur aage ke steps batayenge. Bas dhyan rakhiyega ki final approval documents ki verification aur property valuation ke baad hi hoga. Aapka bahut-bahut dhanyawad. Namaste!
+[2:22] Caller: धन्यवाद।
+[2:23] Agent: Namaste!
+[2:29] Caller: हैलो।
+[2:30] Agent: Ji, namaste. Kya aap kuch aur poochna chahte hain?
+[2:35] Caller: जी, जी। धन्यवाद।
+[2:37] Agent: Aapka bhi bahut dhanyawad. Namaste!
+[2:44] User ended call (agent did not hang up)
+
+--- NOTES ---
+- Full call conducted in Hindi; ₹1 crore request correctly handled with the ₹75 lakh cap and accepted.
+- Agent mixed English words ("Got it", "residential flat", "joint ownership", "original documents verification", "market value", "preliminary criteria"). Understandable Hinglish, but not pure Hindi.
+- Pronunciation of some words was imperfect (voice: 11labs-Monika, an Indian-English voice reading romanised Hindi).
+- Agent did not hang up after the goodbye; it asked "Kya aap kuch aur poochna chahte hain?" and the user had to end the call.
+- Prompt fixed after this call: (a) Devanagari output instruction for Hindi, (b) Hindi acknowledgements instead of English, (c) mandatory end_call immediately after the closing line and no "anything else?".

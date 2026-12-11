@@ -1,5 +1,7 @@
 # AI-Call-Assistant
 
+> **Fogteams assignment:** the voice-agent deliverable is in [`Fogteams/`](Fogteams/) — an Aangan Capital LAP qualification agent built on Retell AI (English + Hindi), with the system prompt, platform config, testing notes, and 8 test-call recordings/transcripts.
+
 A lightweight **voice-enabled chatbot** built using the **Phi-3 Mini** language model, deployed entirely on an **Azure Virtual Machine (VM)** and enhanced with voice input/output for a seamless conversational experience.
 
 ---

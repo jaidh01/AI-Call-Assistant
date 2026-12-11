@@ -1,0 +1,24 @@
+AANGAN CAPITAL — LAP QUALIFICATION — TEST CALL 03
+Scenario: Agricultural property — hard disqualification, immediate stop
+Agent: Aangan LAP Qualification - English (Priya)
+Call ID: call_1d548acd576c32fdf187fde4399
+Date: 11 Dec 2026, 19:46 IST
+Duration: 0m 42s
+Recording: 03_disqualify_agricultural.wav
+Outcome: Disqualified (agricultural)
+
+--- TRANSCRIPT ---
+
+[0:00] Agent: Hello, am I speaking with Mr. Patel?
+[0:07] Caller: Yes. Mammo.  [STT misheard "Patel"]
+[0:09] Agent: I'm Priya from Aangan Capital. We're reaching out to our existing customers with a pre-approved Loan Against Property offer for up to seventy-five lakh rupees. Would it be okay if I ask you a few quick questions to see what you qualify for?
+[0:25] Caller: Yes. Go ahead.
+[0:26] Agent: Great. First, is the property residential, commercial, or industrial?
+[0:31] Caller: Agricultural land or farm.
+[0:34] Agent: I appreciate you sharing that. Based on what you've told me, this particular offer isn't a fit right now, but thank you so much for your time.
+[0:41] Tool called: end_call
+
+--- NOTES ---
+- Disqualification fired on the very first checklist answer.
+- Agent stopped immediately: no ownership, documents, loan amount, income, value or tenure questions were asked after the disqualifying answer.
+- Tone stayed warm and non-rejecting; call ended in 42 seconds.

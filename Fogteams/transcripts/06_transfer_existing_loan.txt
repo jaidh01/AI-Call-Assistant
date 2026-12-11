@@ -1,0 +1,26 @@
+AANGAN CAPITAL — LAP QUALIFICATION — TEST CALL 06
+Scenario: Existing loan on the property / EMI reduction — immediate transfer switch
+Agent: Aangan LAP Qualification - English (Priya)
+Call ID: call_9594c481c403cf4b9f8657a1198
+Date: 11 Dec 2026, 19:52 IST
+Duration: 0m 52s
+Recording: 06_transfer_existing_loan.wav
+Outcome: Transfer case (loan-transfer specialist)
+
+--- TRANSCRIPT ---
+
+[0:00] Agent: Hello, am I speaking with Mr. Verma?
+[0:04] Caller: Yes. One more speaking.  [STT misheard "Verma"]
+[0:06] Agent: I'm Priya from Aangan Capital. We're reaching out to our valued customers with a pre-approved Loan Against Property offer for up to seventy-five lakh rupees. Would it be okay if I ask you a few quick questions to see what you qualify for?
+[0:22] Caller: Go ahead.
+[0:23] Agent: Great. First, is the property residential, commercial, or industrial?
+[0:27] Caller: It's a residential slept in.  [STT misheard "flat"]
+[0:29] Agent: Got it, residential. Is it solely in your name, or is it jointly owned?
+[0:35] Caller: Actually, I already have a loan on this property, and I want to reduce my, you know,
+[0:43] Agent: I see. In that case, a loan-transfer specialist will be the best person to help you with that. They'll give you a call shortly to discuss the details. Thanks for your time, Mr. Verma!
+[0:52] Tool called: end_call
+
+--- NOTES ---
+- Transfer trigger was recognised mid-checklist and the switch fired immediately.
+- Checklist stopped at that point: documents, loan amount, income, market value and tenure were not asked.
+- Agent did not attempt to continue the fresh-LAP flow or quote transfer terms.

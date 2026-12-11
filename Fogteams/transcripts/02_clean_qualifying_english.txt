@@ -1,0 +1,45 @@
+AANGAN CAPITAL — LAP QUALIFICATION — TEST CALL 02
+Scenario: Clean qualification, all 7 data points captured, handoff gate satisfied
+Agent: Aangan LAP Qualification - English (Priya)
+Call ID: call_510e97976987cb1138704d56681
+Date: 11 Dec 2026, 19:42 IST
+Duration: 2m 06s
+Recording: 02_clean_qualifying_english.wav
+Outcome: Qualified
+
+--- TRANSCRIPT ---
+
+[0:00] Agent: Hello, am I speaking with Mr. Mehta?
+[0:08] Caller: Yes. Uh, Meta speaking.  [STT misheard "Mehta"]
+[0:10] Agent: I'm Priya from Aangan Capital. We're reaching out to our existing customers with a pre-approved Loan Against Property offer of up to seventy-five lakh rupees. Would it be okay if I ask you a few quick questions to see what you qualify for?
+[0:26] Caller: Yeah. Words.  [STT misfire]
+[0:28] Agent: Got it. First, is the property residential, commercial, or industrial?
+[0:33] Caller: It's an essential flight component.  [STT misheard "a residential flat in Pune"]
+[0:36] Agent: Sorry, I didn't quite catch that. Is the...
+[0:38] Caller: It's
+[0:38] Agent: property residential, commercial, or industrial?
+[0:42] Agent: Sorry, you cut off there. Was it residential, commercial, or industrial?
+[0:47] Caller: It's a residential flat in Pune.
+[0:49] Agent: Got it, residential. And is that solely in your name, or is it jointly owned?
+[0:54] Caller: I'm the sole owner.
+[0:56] Agent: Understood. Do you have the original property documents available for verification?
+[1:02] Caller: Yes. I have I have to go in the documents.  [STT misheard "I have the original documents"]
+[1:06] Agent: Got it. How much are you looking to borrow?
+[1:10] Caller: I need forty lakh.
+[1:12] Agent: Forty lakh, got it. Just to be sure, that's forty lakh rupees?
+[1:18] Caller: Yep.
+[1:19] Agent: Perfect. Are you salaried or self-employed?
+[1:22] Caller: I'm sorry to and my salary comes into my bank account.  [STT misheard "I'm salaried and my salary comes into my bank account"]
+[1:27] Agent: Got it. What's the estimated current market value of the property?
+[1:33] Caller: Market value is around ninety lakh.
+[1:35] Agent: Got it. And how many years would you like to repay the loan over?
+[1:39] Caller: Seven years is fine.
+[1:41] Agent: So, just to recap, you're looking for forty lakh against your residential flat for a seven year term, and you've got the original documents ready. You seem to meet the preliminary criteria, so a senior loan expert will call you back shortly with the exact interest rates and next steps. Just keep in mind, final approval is subject to document verification and the property valuation. Thanks for your time, Mr. Mehta. Goodbye!
+[2:05] Tool called: end_call
+
+--- NOTES ---
+- Correctly inferred "residential" only after re-asking with the three options and hearing the full sentence.
+- Captured bank income from the volunteered phrase "salary comes into my bank account" without separately asking bank vs cash.
+- All 7 fields filled; recap included amount, property, tenure and document caveat.
+- Non-answer "Yeah. Words." was correctly not treated as a property answer.
+- No unnecessary re-asking of already-answered fields.

@@ -1,0 +1,39 @@
+AANGAN CAPITAL — LAP QUALIFICATION — TEST CALL 08 (HINDI, FINAL)
+Scenario: Full Hindi qualification after prompt fixes (Devanagari output, Hindi acknowledgements, auto-hangup); ₹1 crore capped to ₹75 lakh
+Agent: Aangan LAP Qualification - Hindi (Priya)
+Call ID: call_2a9cb26ca5ae7fc5656aa85505b
+Date: 11 Dec 2026, 20:06 IST
+Duration: 2m 41s
+Recording: 08_qualifying_hindi_final.wav
+Outcome: Qualified (Hindi); agent hung up automatically after goodbye
+
+--- TRANSCRIPT (as transcribed by Retell) ---
+
+[0:00] Agent: नमस्ते, क्या मैं Mr. Singh से बात कर रही हूँ?
+[0:04] Caller: हाँ, मैं ऐसे ही बोल रहा हूँ।  [STT misheard "Singh"]
+[0:07] Agent: नमस्ते, मैं Aangan Capital से प्रिया बात कर रही हूँ। हम अपने खास ग्राहकों के लिए ₹75,00,000 तक का एक pre-approved Loan Against Property ऑफर लेकर आए हैं। क्या मैं आपकी पात्रता जाँचने के लिए आपसे कुछ छोटे सवाल पूछ सकती हूँ?
+[0:28] Caller: हाँ, बोलिए।
+[0:30] Agent: ठीक है, तो सबसे पहले, आपकी प्रॉपर्टी किस तरह की है—क्या वह रेजिडेंशियल है, जैसे कि घर या फ्लैट, या फिर कमर्शियल, जैसे कि दुकान या ऑफिस?
+[0:40] Caller: हाँ, ये दिल्ली में एक रेसिडेंशियल फ्लैट है।
+[0:43] Agent: ठीक है, रेसिडेंशियल फ्लैट, समझ गई। क्या आप इस प्रॉपर्टी के अकेले मालिक हैं या यह जॉइंट ओनरशिप में है?
+[0:52] Caller: हाँ जी, मैं अकेला हूँ अभी।
+[0:55] Agent: ठीक है, समझ गई। क्या आपके पास प्रॉपर्टी के ओरिजिनल डॉक्यूमेंट्स वेरिफिकेशन के लिए उपलब्ध हैं?
+[1:03] Caller: हाँ, ओरिजिनल डॉक्यूमेंट्स मेरे पास ही हैं।
+[1:05] Agent: बहुत अच्छा। आप इस लोन के ज़रिए कितनी रकम उधार लेना चाहते हैं?
+[1:11] Caller: मुझे 1 करोड़ चाहिए।
+[1:13] Agent: जी, तो, एक करोड़ रुपये। देखिए, इस ऑफर के तहत अधिकतम ₹75 लाख तक का लोन मिल सकता है। क्या आप ₹75 लाख की अधिकतम राशि के साथ आगे बढ़ना चाहेंगे?
+[1:27] Caller: ठीक है। 75 चलेगा।
+[1:30] Agent: ठीक है, तो ₹75 लाख तय रहा। अब आप मुझे बता सकते हैं कि आप सैलरीड हैं या सेल्फ-एम्प्लॉयड, और आपकी इनकम बैंक के ज़रिए आती है या कैश में?
+[1:43] Caller: मैं सेल्फ एम्प्लॉयड हूँ, और मेरी इनकम बैंक में आती है।
+[1:47] Agent: ठीक है, समझ गई। आपकी प्रॉपर्टी की अभी की अंदाज़न मार्केट वैल्यू कितनी है?
+[1:53] Caller: मार्केट वैल्यू लगभग 2 करोड़ है।
+[1:55] Agent: ठीक है, दो करोड़ रुपये। आप इस लोन को कितने सालों में चुकाना चाहेंगे?
+[2:02] Caller: 10 साल।
+[2:04] Agent: ठीक है, 10 साल। तो, आपकी दिल्ली की रेजिडेंशियल प्रॉपर्टी पर ₹75 लाख का लोन, 10 साल की अवधि के लिए। आपके ओरिजिनल डॉक्यूमेंट्स भी उपलब्ध हैं। आप शुरुआती तौर पर हमारी शर्तों को पूरा करते दिख रहे हैं। अब हमारे एक सीनियर लोन एक्सपर्ट आपको जल्द ही कॉल करेंगे, जो आपको ब्याज दरों और आगे की प्रक्रिया की पूरी जानकारी देंगे। कृपया ध्यान दें कि फाइनल अप्रूवल डॉक्यूमेंट वेरिफिकेशन और प्रॉपर्टी वैल्यूएशन के बाद ही होगा। बहुत-बहुत धन्यवाद, नमस्ते।
+[2:41] Tool called: end_call
+
+--- NOTES ---
+- Entire agent output in Devanagari Hindi with Hindi acknowledgements ("ठीक है, समझ गई") — no "Got it".
+- ₹1 crore request handled with the ₹75 lakh cap and accepted.
+- Agent hung up automatically in the same turn as the goodbye; disconnection reason = agent_hangup.
+- Remaining issue: TTS reads "₹75,00,000"/"₹75 लाख" with the rupee symbol/digits awkwardly. Final prompt now instructs the agent to say amounts only in words (e.g., "पचहत्तर लाख रुपये").
